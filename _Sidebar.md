@@ -21,9 +21,7 @@
 * [Plugins](plugins)
   * [bricklayer-jquery](plugins/jquery)
   * [bricklayer-lazyElement](plugins/lazyElement)
-
 * [Angular](angular)
 * [React](react)
-
 * [Browser Support](browsers)
 * [License](license)
