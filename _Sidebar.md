@@ -27,6 +27,7 @@
   * [Plugin Development ⚒](Plugins#plugin-development-guide)
   * [bricklayer-jquery](jQuery-Plugin)
   * [bricklayer-lazyElement](Lazy-Element-Plugin)
-* [Angular →](https://github.com/JohnnyTheTank/angular-bricklayer)
-* [React →](http://www.webpackbin.com/V1L4KdVeW)
+* Frameworks
+  * [Angular →](https://github.com/JohnnyTheTank/angular-bricklayer)
+  * [React →](http://www.webpackbin.com/V1L4KdVeW)
 * [License](License)
