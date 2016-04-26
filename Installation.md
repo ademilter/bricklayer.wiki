@@ -1,6 +1,6 @@
 ## CDN
 
-Quick way to use Bricklayer is using CDN *(Content Delivery Network)*. You can start adding these lines into your HTML file.
+Quick way to use Bricklayer is using CDN *(Content Delivery Network)*. You can start adding these lines into your HTML file:
 
 ```html
 <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bricklayer/<version>/bricklayer.min.css">
