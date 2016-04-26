@@ -1,15 +1,15 @@
 * [Why Bricklayer?](Why-Bricklayer%3F)
 * [Quick Start](Quick-Start)
-* [Install](install)
+* Installation
   * [CDN](install/cdn)
   * [NPM](install/npm)
   * [Bower](install/bower)
-* [Methods](methods)
+* Methods
   * [`append(element)`](methods#appendelement)
   * [`prepend(element)`](methods#appendelement)
   * [`destroy()`](methods#destroy)
   * [`redraw()`](methods#redraw)
-* [Events](events)
+* Events
   * Layout Based Events
     * [`append(element)`](methods#appendelement)
     * [`prepend(element)`](methods#appendelement)
