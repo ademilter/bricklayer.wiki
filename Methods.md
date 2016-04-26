@@ -1,6 +1,8 @@
 With Bricklayer, you can add new bricks (some elements with heights) using `append` and `prepend`. It also has `redraw` and `destroy` methods to manage Bricklayer's lifecycle.
 
-## `append(element)`
+---
+
+### `append(element)`
 
 ![Append](https://rawgit.com/ademilter/bricklayer/master/assets/append.png)
 
@@ -27,7 +29,9 @@ var image2 = document.getElementById("image2")
 bricklayer.append([image1, image2])
 ```
 
-## `prepend(element)`
+---
+
+### `prepend(element)`
 
 ![Append](https://rawgit.com/ademilter/bricklayer/master/assets/prepend.png)
 
@@ -54,7 +58,9 @@ var image2 = document.getElementById("image2")
 bricklayer.prepend([image1, image2])
 ```
 
-## `destroy()`
+---
+
+### `destroy()`
 
 When you initialize bricklayer, it creates a ruler element (called `bricklayer-column-sizer`) and some `column` elements. This method destroys bricklayer and related auto-generated elements.
 
@@ -68,7 +74,9 @@ To rebuild the Bricklayer for an element, you should rerun `Bricklayer`:
 bricklayer = new Bricklayer(bricklayer.element)
 ```
 
-## `redraw()`
+---
+
+### `redraw()`
 
 Redraws all columns. Column counts will be recalculated and it rebuilds columns
 with new element positions. It is not recommended to use. If you are building a plugin based on Bricklayer it would be useful.
