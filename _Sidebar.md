@@ -24,4 +24,5 @@
   * [bricklayer-lazyElement](Plugins/lazyElement)
 * [Angular](Angular-Entegration)
 * [React](React-Entegration)
+* [Examples](Examples)
 * [License](License)
