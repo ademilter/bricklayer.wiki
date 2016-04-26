@@ -4,6 +4,9 @@
   * [CDN](Installation#cdn)
   * [NPM](Installation#npm)
   * [Bower](Installation#bower)
+* [Examples](Examples)
+  * [Colourful Boxes →](http://bricklayer.js.org/index.html)
+  * [Gradient Wall →](http://bricklayer.js.org/gradient-wall.html)
 * [Methods](Methods)
   * [`append(element)`](methods#appendelement)
   * [`prepend(element)`](methods#prependelement)
@@ -24,9 +27,8 @@
   * [Plugin Development ⚒](Plugins#plugin-development-guide)
   * [bricklayer-jquery](jQuery-Plugin)
   * [bricklayer-lazyElement](Lazy-Element-Plugin)
+
 * [Angular →](https://github.com/JohnnyTheTank/angular-bricklayer)
 * [React →](http://www.webpackbin.com/V1L4KdVeW)
-* [Examples](Examples)
-  * [Colourful Boxes →](http://bricklayer.js.org/index.html)
-  * [Gradient Wall →](http://bricklayer.js.org/gradient-wall.html)
+
 * [License](License)
