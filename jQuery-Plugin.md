@@ -8,6 +8,8 @@
 <script src="//cdnjs.cloudflare.com/ajax/libs/bricklayer/0.4.1/plugins/jquery/bricklayer.jquery.min.js"></script>
 ```
 
+For advanced installation options plase see [installations page](Installation).
+
 > Note: jQuery Plugin doesn't have directly NPM or Bower installations yet.
 
 ## Usage
