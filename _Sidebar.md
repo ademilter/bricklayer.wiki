@@ -9,11 +9,11 @@
   * [`destroy()`](methods#destroy)
   * [`redraw()`](methods#redraw)
 * [Events](Events)
-  * Layout Based Events
+  * [Layout Based Events](Events#layout-based-events)
     * [`on("breakpoint")`](Events#breakpoint)
     * [`on("redraw")`](Events#redraw)
     * [`on("destroy")`](Events#destroy)
-  * Element Based Events
+  * [Element Based Events](Events#element-based-events)
     * [`on("beforeAppend")`](Events#beforeappend)
     * [`on("beforePrepend")`](Events#beforeprepend)
     * [`on("afterAppend")`](Events#beforeprepend)
