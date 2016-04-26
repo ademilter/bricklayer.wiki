@@ -12,15 +12,13 @@
  - :skull: **No inline styles**, static positioning.
  - :package: Integrates with **jQuery**, **Angular.js** and **React.js** easily.
 
-[Quick Start using Bricklayer →](Quick-Start)
+[Read Tutorial and Documentation →](Quick-Start)
+
+[Play with Bricklayer on CodePen.io](http://codepen.io/f/pen/QNBwrO)
+[Play with Bricklayer on JSFiddle](https://jsfiddle.net/fka/totn2yL0/)
 
 ---
 
-## Playgrounds
-
- - Play with Bricklayer on [CodePen.io](http://codepen.io/f/pen/QNBwrO)
- - Play with Bricklayer on [JSFiddle](https://jsfiddle.net/fka/totn2yL0/)
-
----
-
+<center>
 [![Image](https://rawgit.com/ademilter/bricklayer/master/assets/screenshot.gif)](http://ademilter.github.io/bricklayer)
+</center>
