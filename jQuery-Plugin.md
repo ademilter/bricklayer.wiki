@@ -5,7 +5,7 @@
 <script src="//cdnjs.cloudflare.com/ajax/libs/bricklayer/<version>/bricklayer.min.js"></script>
 
 <!-- You should also add bricklayer.jquery.js -->
-<script src="//cdnjs.cloudflare.com/ajax/libs/bricklayer/0.4.1/plugins/jquery/bricklayer.jquery.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/bricklayer/<version>/plugins/jquery/bricklayer.jquery.min.js"></script>
 ```
 
 For advanced installation options plase see [installations page](Installation).
