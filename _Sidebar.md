@@ -18,6 +18,7 @@
     * [`on("beforePrepend")`](Events#beforeprepend)
     * [`on("afterAppend")`](Events#beforeprepend)
     * [`on("afterPrepend")`](Events#beforeprepend)
+* [`.bricklayer-column-sizer`](Bricklayer-Column-Sizer)
 * Plugins
   * [bricklayer-jquery](Plugins/jquery)
   * [bricklayer-lazyElement](Plugins/lazyElement)
