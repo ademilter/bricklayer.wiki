@@ -41,7 +41,8 @@ After installing bricklayer, source files be downloaded to `bower_components/bri
 Just include them in your HTML file,
 
 ```html
-
+<link rel="stylesheet" href="./bower_components/bricklayer/dist/bricklayer.min.css">
+<script src="./bower_components/bricklayer/dist/bricklayer.min.js"></script>
 ```
 
 And now you can start using `Bricklayer` class:
