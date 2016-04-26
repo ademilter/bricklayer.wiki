@@ -2,7 +2,13 @@
 
 You can add listeners to Bricklayer for full control. These allow you to
 create more extensible layouts. You can use these events especially for
-animations. Please see examples.
+animations. Please see [examples](Examples).
+
+Assuming you have a bricklayer instance:
+
+```js
+var bricklayer = new Bricklayer(document.querySelector('.bricklayer'))
+```
 
 ### Layout Based Events
 
