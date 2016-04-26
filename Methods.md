@@ -4,6 +4,8 @@ With Bricklayer, you can add new bricks (some elements with heights) using `appe
 
 #### `append(element)`
 
+![Append](https://rawgit.com/ademilter/bricklayer/master/assets/append.png)
+
 Adds new element to the bottom of the container. It finds the best place to put the element.
 
 ```js
@@ -28,6 +30,8 @@ bricklayer.append([image1, image2])
 ```
 
 #### `prepend(element)`
+
+![Append](https://rawgit.com/ademilter/bricklayer/master/assets/prepend.png)
 
 Adds new element to the top of the container. It finds the best place to put the element.
 
