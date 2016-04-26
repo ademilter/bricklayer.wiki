@@ -1,7 +1,9 @@
 ## Download
 
-- [`bricklayer.min.js`](https://raw.githubusercontent.com/ademilter/bricklayer/master/dist/bricklayer.min.js)
-- [`bricklayer.min.css`](https://raw.githubusercontent.com/ademilter/bricklayer/master/dist/bricklayer.min.css)
+You can download minified files and start using in your project.
+
+- [`bricklayer.min.js`](https://raw.githubusercontent.com/ademilter/bricklayer/master/dist/bricklayer.min.js) (1.6KB)
+- [`bricklayer.min.css`](https://raw.githubusercontent.com/ademilter/bricklayer/master/dist/bricklayer.min.css) (0.7KB)
 
 ## CDN
 
