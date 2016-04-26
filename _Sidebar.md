@@ -21,7 +21,7 @@
     * [`on("afterPrepend")`](Events#beforeprepend)
 * [Responsiveness](Bricklayer-Column-Sizer)
 * [Plugins](Plugins)
-  * [Plugin Development Guide ⚒](Plugins#plugin-development-guide)
+  * [Plugin Development ⚒](Plugins#plugin-development-guide)
   * [bricklayer-jquery](jQuery-Plugin)
   * [bricklayer-lazyElement](Lazy-Element-Plugin)
 * [Angular →](https://github.com/JohnnyTheTank/angular-bricklayer)
