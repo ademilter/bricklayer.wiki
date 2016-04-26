@@ -48,23 +48,23 @@ Now, we wrapped `.bricklayer-column-sizer` with `@media` query. But this layout 
 
 Giving a percentage value will make the column *fluid*.
 
-```scss
+```css
 .bricklayer {
   width: 500px;
 }
 
 @media screen and (min-width: 768px) {
   .bricklayer-column-sizer {
-    // Each column will be 100px width and there will be 5 columns.
+    /* Each column will be 100px width and there will be 5 columns. */
     width: 20%;
   }
 }
 
-// You should add more media queries to make it fully responsive.
+/* You should add more media queries to make it fully responsive. */
 
 @media screen and (min-width: 768px) {
   .bricklayer-column-sizer {
-    // Each column will be 125px width and there will be 4 columns.
+    /* Each column will be 125px width and there will be 4 columns. */
     width: 25%;
   }
 }
