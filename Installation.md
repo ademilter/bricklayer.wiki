@@ -28,6 +28,8 @@ var bricklayer = new Bricklayer(document.querySelector('.bricklayer'))
 
 ## Bower
 
+[![Bower version](https://badge.fury.io/bo/bricklayer.svg)](https://badge.fury.io/bo/bricklayer)
+
 To install Bricklayer from Bower, you should run
 
 ```
