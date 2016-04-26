@@ -20,7 +20,7 @@
     * [`on("afterAppend")`](Events#beforeprepend)
     * [`on("afterPrepend")`](Events#beforeprepend)
 * [Responsiveness](Bricklayer-Column-Sizer)
-* Plugins
+* [Plugins](Plugins)
   * [bricklayer-jquery](Plugins/jquery)
   * [bricklayer-lazyElement](Plugins/lazyElement)
 * [Angular](Angular-Entegration)
