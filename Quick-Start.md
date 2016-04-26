@@ -42,6 +42,8 @@ Bricklayer needs a list with `bricklayer` class name. First level elements are t
 }
 ```
 
+[Read more about `bricklayer-column-sizer`](Bricklayer-Column-Sizer)
+
 ## 4. Make Them Bricks Using `Bricklayer` Class
 
 You should build `Bricklayer` with a container element.
