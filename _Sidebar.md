@@ -1,5 +1,6 @@
 * [Quick Start](Quick-Start)
 * [Installation](Installation)
+  * [Download](Installation#download)
   * [CDN](Installation#cdn)
   * [NPM](Installation#npm)
   * [Bower](Installation#bower)
