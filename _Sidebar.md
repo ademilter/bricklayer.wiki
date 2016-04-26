@@ -18,7 +18,7 @@
     * [`beforeAppend`](events#beforeappend)
     * [`beforePrepend`](events#beforeprepend)
     * [`beforePrepend`](events#beforeprepend)
-* [Plugins](plugins)
+* Plugins
   * [bricklayer-jquery](plugins/jquery)
   * [bricklayer-lazyElement](plugins/lazyElement)
 * [Angular](angular)
