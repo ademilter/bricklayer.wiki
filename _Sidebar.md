@@ -2,7 +2,7 @@
 * [Quick Start](Quick-Start)
 * Installation
   * [CDN](install/cdn)
-  * [NPM](install/npm)
+  * [NPM](NPM-Instructions)
   * [Bower](install/bower)
 * Methods
   * [`append(element)`](methods#appendelement)
