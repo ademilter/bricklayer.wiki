@@ -1,5 +1,5 @@
 * [Why Bricklayer?](why)
-* [Quick Start](quickstart)
+* [Quick Start](Quick-Start)
 * [Install](install)
   * [CDN](install/cdn)
   * [NPM](install/npm)
