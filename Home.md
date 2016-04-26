@@ -14,8 +14,8 @@
 
 [Read Tutorial and Documentation →](Quick-Start)
 
-[Play with Bricklayer on CodePen.io](http://codepen.io/f/pen/QNBwrO)
-[Play with Bricklayer on JSFiddle](https://jsfiddle.net/fka/totn2yL0/)
+ - [Play with Bricklayer on CodePen.io](http://codepen.io/f/pen/QNBwrO)
+ - [Play with Bricklayer on JSFiddle](https://jsfiddle.net/fka/totn2yL0/)
 
 ---
 
