@@ -12,7 +12,7 @@
  - :skull: **No inline styles**, static positioning.
  - :package: Integrates with **jQuery**, **Angular.js** and **React.js** easily.
 
-[Quick Start Brciklayer →](Quick-Start)
+[Quick Start using Bricklayer →](Quick-Start)
 
 ---
 
