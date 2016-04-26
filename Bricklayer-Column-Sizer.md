@@ -21,7 +21,7 @@ It says, `.bricklayer` is `500px` width, and `.bricklayer-column-sizer` is `100p
 This is how the algorithm works:
 
 ```js
-500 / 100 = 5 # Bricklayer will be 5 columns. 
+500 / 100 = 5 // Bricklayer will be 5 columns. 
 ```
 
 ### Responsiveness
