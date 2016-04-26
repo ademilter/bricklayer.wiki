@@ -1,15 +1,64 @@
-| Extension | Description | Vendor | Demo |
-| --------- | ----------- | ------ | ---- |
-| [bricklayer-jquery](src/plugins/jquery/README.md) | Adds jQuery support as jQuery plugin | Official | [http://codepen.io/f/pen/zqLJNa](http://codepen.io/f/pen/zqLJNa) |
-| [bricklayer-lazyElement](src/plugins/lazyElement/README.md) | Adds lazy element appending/prepending support. Useful for **adding lazily loaded elements like images or ajax** | Official | N/A |
+Bricklayer is a simple class that you can extend easily.
 
-## Bricklayer with Popular Frameworks
+## Plugin Development Guide
 
-Since Bricklayer is purely vanilla, you can use it with your frameworks. Here some framework examples:
+This is a simple plugin base:
+```js
+Bricklayer.prototype.yourAwesomePlugin = function () {
+  console.log(this);
+}
+```
 
-| Framework | How to use? | Playground |
-| --------- | -------------------- | ---------- |
-| **Angular.js** | You can use [JohnnyTheTank/angular-bricklayer](https://github.com/JohnnyTheTank/angular-bricklayer) | [http://plnkr.co/edit/mo3G36](http://plnkr.co/edit/mo3G36?p=info) |
-| **React** | Built-in Support (Check out Playground) | [http://www.webpackbin.com/V1L4KdVeW](http://www.webpackbin.com/V1L4KdVeW) |
+Now you can use it as:
 
-You can also [add your examples](https://github.com/ademilter/bricklayer/issues/new?title=Bricklayer%20Framework%20Example) to the list!
+```js
+bricklayer.yourAwesomePlugin()
+```
+
+### Element
+
+You can reach out container element (first parameter of constructor) using `this.element`
+
+```js
+new Bricklayer(document.querySelector('bricklayer'))
+```
+
+Element will be the container:
+
+```js
+Bricklayer.prototype.yourAwesomePlugin = function () {
+  console.log( this.element ) // this.element is `document.querySelector('bricklayer')`
+}
+```
+
+### Options
+
+People can pass options to the Bricklayer, and your plugin can reach out them.
+
+```js
+new Bricklayer(document.querySelector('bricklayer'), {awesomeOption: true})
+```
+
+Element will be the container:
+
+```js
+Bricklayer.prototype.yourAwesomePlugin = function () {
+  console.log( this.options.awesomeOption ) // true
+}
+```
+
+### Other Methods
+
+Beside public methods, you can also use some helper methods which can help you when you develop plugins:
+
+| Method/Property Name | Description | Return Type | Type |
+| -------------------- | ----------- | ----------- | ---- |
+| `getColumnCount()` | Returns number of columns | `number` | Method |
+| `checkColumnCount()` | Recalculates column count | `void` | Method |
+| `findMinHeightColumn()` | Finds the minimum heighted column | `HTMLElement` | Method |
+| `getColumns()` | Returns all column elements | `[HTMLElement]` | Method |
+| `reorderElements(columnCount : number)` | Reorders elements by given `columnCount` parameter | `void` | Method |
+| `getElementsInOrder()` | Returns all elements in order | `[HTMLElement]` | Method |
+| `ruler` | `.bricklayer-column-sizer` Element | `HTMLElement` | Property |
+| `columnCount` | Calculated column count | `number` | Property |
+| `elements` | All elements in container | `[HTMLElement]` | Property |
