@@ -1,3 +1,8 @@
+## Download
+
+- [`bricklayer.min.js`](https://raw.githubusercontent.com/ademilter/bricklayer/master/dist/bricklayer.min.js)
+- [`bricklayer.min.css`](https://raw.githubusercontent.com/ademilter/bricklayer/master/dist/bricklayer.min.css)
+
 ## CDN
 
 Quick way to use Bricklayer is using CDN *(Content Delivery Network)*. You can start adding these lines into your HTML file:
