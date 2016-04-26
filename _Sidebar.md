@@ -26,4 +26,6 @@
 * [Angular →](https://github.com/JohnnyTheTank/angular-bricklayer)
 * [React →](http://www.webpackbin.com/V1L4KdVeW)
 * [Examples](Examples)
+  * [Colourful Boxes →](http://bricklayer.js.org/index.html)
+  * [Gradient Wall →](http://bricklayer.js.org/gradient-wall.html)
 * [License](License)
