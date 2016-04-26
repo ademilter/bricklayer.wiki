@@ -1,5 +1,7 @@
 Column sizer is a **virtual** element you do not see in the screen. It's technically not virtual but semantically is. Bricklayer uses it to calculate column sizes.
 
+![](https://rawgit.com/ademilter/bricklayer/master/assets/column-sizer.png)
+
 ### Basics
 
 Let's talk about an example:
