@@ -8,7 +8,7 @@
 <script src="//cdnjs.cloudflare.com/ajax/libs/bricklayer/<version>/plugins/lazyElement/bricklayer.lazyElement.min.js"></script>
 ```
 
-For advanced installation options plase see [installations page](Installation)
+For advanced installation options plase see [installations page](Installation).
 
 > Note: Lazy Element Plugin doesn't have NPM or Bower installations yet.
 
