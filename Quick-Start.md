@@ -1,4 +1,4 @@
-## Install Bricklayer
+## 1. Install Bricklayer
 
 ```html
 <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bricklayer/0.4.2/bricklayer.min.css">
@@ -7,7 +7,7 @@
 
 Please see [NPM](Installation#npm) and [Bower](Installation#bower) instructions if you do not prefer using CDN.
 
-## Create a Simple List
+## 2. Create a Simple List
 
 Bricklayer needs a list with `bricklayer` class name. First level elements are the bricks.
 
@@ -22,7 +22,7 @@ Bricklayer needs a list with `bricklayer` class name. First level elements are t
 </div>
 ```
 
-## Define **Bricklayer Column Size**
+## 3. Define **Bricklayer Column Size**
 
 `.bricklayer-column-sizer` is a virtual element that you don't see in the screen. It's being used to decide column size using media queries.
 
@@ -42,7 +42,7 @@ Bricklayer needs a list with `bricklayer` class name. First level elements are t
 }
 ```
 
-## Make Them Bricks Using `Bricklayer` Class
+## 4. Make Them Bricks Using `Bricklayer` Class
 
 You should build `Bricklayer` with a container element.
 
