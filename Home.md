@@ -12,4 +12,4 @@
  - :skull: **No inline styles**, static positioning.
  - :package: Integrates with **jQuery**, **Angular.js** and **React.js** easily.
 
-[Read why you should use Bricklayer](Why-Bricklayer)
+[Read why you should use Bricklayer](Why-Bricklayer%3F)
