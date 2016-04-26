@@ -1,9 +1,9 @@
 * [Why Bricklayer?](Why-Bricklayer%3F)
 * [Quick Start](Quick-Start)
-* Installation
-  * [CDN](install/cdn)
-  * [NPM](NPM-Instructions)
-  * [Bower](install/bower)
+* [Installation](Installation)
+  * [CDN](Installation#CDN)
+  * [NPM](Installation#NPM)
+  * [Bower](Installation#Bower)
 * Methods
   * [`append(element)`](methods#appendelement)
   * [`prepend(element)`](methods#appendelement)
