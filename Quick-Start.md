@@ -1,10 +1,9 @@
 ## Install Bricklayer
 
 ```html
-<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bricklayer/<version>/bricklayer.min.css">
-<script src="//cdnjs.cloudflare.com/ajax/libs/bricklayer/<version>/bricklayer.min.js"></script>
+<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/bricklayer/0.4.2/bricklayer.min.css">
+<script src="//cdnjs.cloudflare.com/ajax/libs/bricklayer/0.4.2/bricklayer.min.js"></script>
 ```
-> `<version>` should be latest version of Bricklayer.
 
 Please see [NPM](Installation#npm) and [Bower](Installation#bower) instructions if you do not prefer using CDN.
 
