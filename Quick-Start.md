@@ -6,7 +6,7 @@
 ```
 > `<version>` should be latest version of Bricklayer.
 
-Please see [NPM](NPM%20Instructions) and [Bower](Bower%20Instructions) instructions if you do not prefer using CDN.
+Please see [NPM](Installation#npm) and [Bower](Installation#bower) instructions if you do not prefer using CDN.
 
 ## Create a Simple List
 
