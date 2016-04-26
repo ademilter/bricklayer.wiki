@@ -16,11 +16,6 @@
 
 ---
 
-## Examples
-
- - [Colourful Boxes](http://bricklayer.js.org/index.html)
- - [Gradient Wall](http://bricklayer.js.org/gradient-wall.html)
-
 ## Playgrounds
 
  - Play with Bricklayer on [CodePen.io](http://codepen.io/f/pen/QNBwrO)
