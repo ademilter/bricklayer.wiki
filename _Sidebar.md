@@ -25,9 +25,9 @@
 * [Responsiveness](Bricklayer-Column-Sizer)
 * [Plugins](Plugins)
   * [Plugin Development ⚒](Plugins#plugin-development-guide)
-  * [bricklayer-jquery](jQuery-Plugin)
-  * [bricklayer-lazyElement](Lazy-Element-Plugin)
+  * **[bricklayer-jquery](jQuery-Plugin)**
+  * **[bricklayer-lazyElement](Lazy-Element-Plugin)**
 * Frameworks
-  * [Angular →](https://github.com/JohnnyTheTank/angular-bricklayer)
-  * [React →](http://www.webpackbin.com/V1L4KdVeW)
+  * **[Angular →](https://github.com/JohnnyTheTank/angular-bricklayer)**
+  * **[React →](http://www.webpackbin.com/V1L4KdVeW)**
 * [License](License)
