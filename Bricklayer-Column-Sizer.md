@@ -48,7 +48,7 @@ Now, we wrapped `.bricklayer-column-sizer` with `@media` query. But this layout 
 
 Giving a percentage value will make the column *fluid*.
 
-```css
+```scss
 .bricklayer {
   width: 500px;
 }
