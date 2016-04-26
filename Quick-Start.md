@@ -42,7 +42,7 @@ Bricklayer needs a list with `bricklayer` class name. First level elements are t
 }
 ```
 
-[Read more about `bricklayer-column-sizer`](Bricklayer-Column-Sizer)
+`bricklayer-column-sizer` is the base idea of Bricklayer. [Read more about `bricklayer-column-sizer`](Bricklayer-Column-Sizer) how to use it.
 
 ## 4. Make Them Bricks Using `Bricklayer` Class
 
