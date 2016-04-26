@@ -1,4 +1,3 @@
-* [Why Bricklayer?](Why-Bricklayer%3F)
 * [Quick Start](Quick-Start)
 * [Installation](Installation)
   * [CDN](Installation#cdn)
