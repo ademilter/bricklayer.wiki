@@ -5,13 +5,13 @@
   * [Bower](Installation#bower)
 * [Methods](Methods)
   * [`append(element)`](methods#appendelement)
-  * [`prepend(element)`](methods#appendelement)
+  * [`prepend(element)`](methods#prependelement)
   * [`destroy()`](methods#destroy)
   * [`redraw()`](methods#redraw)
 * [Events](Events)
   * Layout Based Events
-    * [`on("breakpoint")`](Events#appendelement)
-    * [`on("redraw")`](Events#appendelement)
+    * [`on("breakpoint")`](Events#breakpoint)
+    * [`on("redraw")`](Events#redraw)
     * [`on("destroy")`](Events#destroy)
   * Element Based Events
     * [`on("beforeAppend")`](Events#beforeappend)
