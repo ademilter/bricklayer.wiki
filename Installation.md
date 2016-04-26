@@ -1,0 +1,40 @@
+## CDN
+
+
+## NPM
+
+To install Bricklayer from NPM, you should run
+
+```
+npm install bricklayer --save
+```
+
+After installing npm package, you'll have `Bricklayer` function:
+
+```js
+var Bricklayer = require("bricklayer");
+
+var bricklayer = new Bricklayer(document.querySelector('.bricklayer'))
+```
+
+## Bower
+
+To install Bricklayer from Bower, you should run
+
+```
+bower install bricklayer --save
+```
+
+After installing bricklayer, source files be downloaded to `bower_components/bricklayer/dist`
+
+Just include them in your HTML file,
+
+```html
+
+```
+
+And now you can start using `Bricklayer` class:
+
+```js
+var bricklayer = new Bricklayer(document.querySelector('.bricklayer'))
+```
