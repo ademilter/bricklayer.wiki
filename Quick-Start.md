@@ -51,3 +51,5 @@ You should build `Bricklayer` with a container element.
 ```js
 var bricklayer = new Bricklayer(document.querySelector('.bricklayer'))
 ```
+
+`bricklayer` instance has [some methods ⇢](Methods) and emits [some events ⇢](Events) which are useful for your interfaces' lifecycle.
