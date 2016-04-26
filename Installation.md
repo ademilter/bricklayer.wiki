@@ -10,6 +10,8 @@ Quick way to use Bricklayer is using CDN *(Content Delivery Network)*. You can s
 
 ## NPM
 
+[![npm version](https://badge.fury.io/js/bricklayer.svg)](https://badge.fury.io/js/bricklayer)
+
 To install Bricklayer from NPM, you should run
 
 ```
